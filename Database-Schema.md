@@ -13,7 +13,7 @@
 * Sequelize hasMany Posts association
 * Sequelize hasOne Feed association
 
-## Posts
+## Tales
 
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
@@ -25,3 +25,26 @@
 | updatedAt | datetime 	| not null |
 * Sequelize belongsTo User association
 * Sequelize belongsTo Feed association
+
+## Lore
+
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| userId | integer | not null, foreignKey |
+| postId | integer | not null, foreignKey |
+| createdAt | datetime 	| not null |
+| updatedAt | datetime 	| not null |
+* Lore is a joins table between users and tales
+
+## liked_tales
+
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| userId | integer | not null, foreignKey |
+| postId | integer | not null, foreignKey |
+| createdAt | datetime 	| not null |
+| updatedAt | datetime 	| not null |
+
+
