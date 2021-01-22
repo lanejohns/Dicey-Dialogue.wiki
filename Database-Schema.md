@@ -10,8 +10,9 @@
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * unique index on email
-* Sequelize hasMany Posts association
-* Sequelize hasOne Feed association
+* Sequelize hasMany Tales association
+* Sequelize hasOne Lore association
+* Sequelize hasMany liked_tales association
 
 ## Tales
 
@@ -24,7 +25,7 @@
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * Sequelize belongsTo User association
-* Sequelize belongsTo Feed association
+* Sequelize belongsTo Lore association
 
 ## Lore
 
@@ -36,6 +37,7 @@
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * Lore is a joins table between users and tales
+* Sequelize Lore belongs to User association
 
 ## liked_tales
 
@@ -46,5 +48,6 @@
 | postId | integer | not null, foreignKey |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
+* Sequelize belongsTo User association
 
 
